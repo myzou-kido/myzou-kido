@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**myzou-kido/myzou-kido** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Raghav 👋
 
-Here are some ideas to get you started:
+> Still figuring out how to sneeze so the whole world catches a cold.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+I write code,  
+break it,  
+and go to war with it.
+
+Only to realize I'm losing  
+and reach for the power button.
+
+But if you're still curious about me,  
+[come find out](https://github.com/myzou-kido/About_me).
+
+---
+
+## Currently
+
+- 🧠 Teaching this C++ to make sense
+- 🏄 Learning to surf Open Source
+- 🔨 Hammering away at [Care](https://github.com/myzou-kido/Care)
+
+---
+
+> Until the next bug shows up.
